@@ -1,0 +1,2 @@
+# Intelligent-House-hold-Energy-Power-Consumption-and-Forecasting-for-anomaly-detection
+This project develops an intelligent energy management system using a Transformer-based deep learning model to forecast household electricity consumption and detect anomalies. By analyzing historical smart meter data, the system predicts future energy usage and identifies abnormal consumption patterns, helping improve energy efficiency .
